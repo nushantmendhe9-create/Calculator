@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f0e8;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #f5f0e8;
+}
+
+.calculator {
+  background: #ede8dc;
+  border-radius: 20px;
+  padding: 24px;
+  width: 300px;
+  box-shadow: 0 8px 32px rgba(180, 160, 120, 0.3);
+}
+
+.display {
+  background: #faf7f2;
+  color: #3d2b1f;
+  font-size: 2rem;
+  padding: 16px 20px;
+  border-radius: 12px;
+  text-align: right;
+  margin-bottom: 16px;
+  min-height: 60px;
+  word-break: break-all;
+  border: 1px solid #d9d0c0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  padding: 20px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #3d2b1f;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+  box-shadow: 0 3px 6px rgba(180, 160, 120, 0.25);
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Button Colors */
+.dark   { background: #e8e0d0; color: #3d2b1f; }
+.red    { background: #c0765a; color: #ffffff; }
+.orange { background: #c8996a; color: #ffffff; }
+.green  { background: #7a9e7e; color: #ffffff; }
+
+.zero {
+  grid-column: span 3;
+}
